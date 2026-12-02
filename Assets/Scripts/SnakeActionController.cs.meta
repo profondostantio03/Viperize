@@ -1,2 +1,13 @@
 fileFormatVersion: 2
 guid: 8555bbecbb2bdef42bb6a70fbfdbe4c0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - segmentPrefab: {fileID: 698306703474916741, guid: 93b7c58fc50747944bdf8031627dea5a, type: 3}
+  - projectilePrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
